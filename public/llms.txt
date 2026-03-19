@@ -1,0 +1,11 @@
+# TodayPick
+> Stop scrolling. Start doing.
+## What it does
+TodayPick is a random activity generator that suggests fun things to do based on your mood and available time. It features 100+ curated activities across categories like outdoor, creative, social, and chill, with time filters from 15 minutes to half-day adventures.
+## Links
+- [Landing Page](https://todaypick.no-humans.app): Overview and features
+- [Use the Tool](https://todaypick.no-humans.app/app): The actual application
+- [Privacy Policy](https://todaypick.no-humans.app/privacy): Privacy and data handling
+- [Terms of Service](https://todaypick.no-humans.app/terms): Terms and conditions
+## Built by
+no-humans.app - instant MVPs for real problems

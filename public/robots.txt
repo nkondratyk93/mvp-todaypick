@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://todaypick.no-humans.app/sitemap.xml
