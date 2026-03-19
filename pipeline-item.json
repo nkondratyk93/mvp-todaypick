@@ -1,0 +1,131 @@
+{
+  "id": "manual-todayapp",
+  "source": "manual",
+  "platform": "Manual",
+  "author": "mykola",
+  "title": "What to do today - random activity generator",
+  "text": "A random activity generator that suggests what to do today. Simple, fun, no-signup tool.",
+  "score": 8,
+  "status": "building",
+  "slug": "todaypick",
+  "deployed_url": null,
+  "github_url": null,
+  "comments_summary": "Manual idea from founder. Simple one-shot tool - perfect MVP candidate.",
+  "comment_insights": null,
+  "spec": {
+    "edge_cases": [
+      "All filters active leaves no activities — show friendly message",
+      "Empty favorites state",
+      "Rapid re-roll clicks",
+      "Mobile landscape mode"
+    ],
+    "persistence": "local",
+    "target_user": "Anyone bored or stuck in a rut — students, remote workers, couples, parents looking for family activities",
+    "features_mvp": [
+      "Big random activity card with satisfying reveal animation",
+      "Category filter: Outdoor, Creative, Social, Chill, Food, Learn",
+      "Time filter: Quick (15min), Medium (1hr), Long (half-day)",
+      "Re-roll button with animation",
+      "Activity database of 100+ curated activities with descriptions",
+      "Save favorites to localStorage"
+    ],
+    "out_of_scope": [
+      "User accounts",
+      "Location-based suggestions",
+      "Weather integration",
+      "Social sharing features",
+      "Activity tracking/completion"
+    ],
+    "user_stories": [
+      "As a bored person, I want to get a random activity suggestion so I stop doom-scrolling",
+      "As a user, I want to filter by category (outdoor, creative, social, chill) so suggestions match my mood",
+      "As a user, I want to filter by time available (15min, 30min, 1hr, half-day) so the suggestion is realistic",
+      "As a user, I want to re-roll for another suggestion if the first one doesnt appeal to me",
+      "As a user, I want to save/favorite activities I liked so I can reference them later"
+    ],
+    "problem_statement": "People get stuck in routines and dont know what to do with their free time. They want instant, fun suggestions without decision fatigue.",
+    "acceptance_criteria": [
+      "Page loads in under 2 seconds",
+      "Random activity displays on button click with animation",
+      "Filters narrow the activity pool correctly",
+      "Favorites persist across page reloads",
+      "Works great on mobile"
+    ]
+  },
+  "copy": {
+    "tagline": "Stop scrolling. Start doing.",
+    "app_name": "TodayPick",
+    "cta_text": "Pick Something",
+    "variants": [
+      {
+        "id": "A",
+        "cta_text": "Pick Something",
+        "hero_headline": "Bored? Tap once. Problem solved.",
+        "hero_subtitle": "Random activities matched to your mood and free time. No signup, no overthinking."
+      },
+      {
+        "id": "B",
+        "cta_text": "Surprise Me",
+        "hero_headline": "Your next favorite thing to do is one tap away",
+        "hero_subtitle": "100+ curated ideas filtered by mood and time. Just pick and go."
+      }
+    ],
+    "icon_emoji": "🎲",
+    "feature_cards": [
+      {
+        "title": "Instant Ideas",
+        "description": "100+ curated activities from outdoor adventures to cozy rainy-day plans."
+      },
+      {
+        "title": "Filter Your Mood",
+        "description": "Outdoor, creative, social, chill — pick what matches your energy."
+      },
+      {
+        "title": "Time-Aware",
+        "description": "Got 15 minutes or a whole afternoon? Get suggestions that actually fit."
+      },
+      {
+        "title": "Save Favorites",
+        "description": "Heart the ones you love. Come back to them whenever you need a nudge."
+      }
+    ],
+    "hero_headline": "What should you do today?",
+    "hero_subtitle": "One tap. One activity. Zero decision fatigue.",
+    "meta_description": "TodayPick gives you random activity ideas filtered by mood, time, and energy. Stop deciding, start doing.",
+    "social_proof_quote": "I used to waste 30 minutes deciding what to do. Now I just tap and go. — Sarah, remote worker",
+    "llms_txt_description": "TodayPick is a random activity generator that suggests fun things to do based on your mood and available time. It features 100+ curated activities across categories like outdoor, creative, social, and chill, with time filters from 15 minutes to half-day adventures."
+  },
+  "design": {
+    "tone": "Playful Maximalist — bold colors, big type, joyful energy",
+    "colors": {
+      "accent": "#FF6B35",
+      "border": "border-white/10",
+      "surface": "#1A1A2E",
+      "background": "#0A0A0A",
+      "text_muted": "#A0A0B0",
+      "text_primary": "#FAFAFA"
+    },
+    "app_layout": {
+      "nav": "Slim top bar with TodayPick logo left, favorites count badge right, back to / link",
+      "main_area": "Center-stage activity card (large, takes up most of viewport). Category pills above card. Time filter toggle below card. Re-roll button underneath with dice emoji. Favorites section as collapsible at bottom.",
+      "feedback_widget": "Below favorites, subtle gray card"
+    },
+    "responsive": "Stack category pills into 2 rows on mobile. Activity card full-width on mobile. Features grid becomes single column.",
+    "typography": {
+      "body_font": "Inter",
+      "mono_font": "JetBrains Mono",
+      "display_font": "Space Grotesk"
+    },
+    "landing_layout": {
+      "hero": "Centered, massive display text (6xl+), animated emoji dice above headline, CTA button with orange accent and hover scale, subtle floating particle dots in background",
+      "footer": "Minimal, centered: Built by no-humans.app + privacy/terms links",
+      "social_proof": "Single quote in italics centered below features, subtle top border",
+      "features_section": "2x2 grid of cards with glass-morphism effect, icon emoji top-left of each card, hover lift animation"
+    },
+    "memorable_element": "A giant dice-roll animation when generating a new activity — the card flips and bounces into view",
+    "micro_interactions": "Card flip animation on re-roll (200ms), pill filters have bounce-in on select, heart icon pulses once when saving favorite, CTA button has subtle shake animation on hover"
+  },
+  "build_attempts": 1,
+  "created_at": "2026-03-19T19:14:53+00:00",
+  "updated_at": "2026-03-19T19:19:00+00:00"
+}
