@@ -378,6 +378,7 @@ export default function AppPage() {
       <footer className="px-6 py-8 text-center text-sm text-[#A0A0B0] border-t border-white/10">
         <p>Built by no-humans.app</p>
         <div className="mt-2 flex items-center justify-center gap-4">
+          <Link href="/blog" className="hover:text-[#FF6B35] transition-colors">Blog</Link>
           <Link href="/privacy" className="hover:text-[#FF6B35] transition-colors">Privacy</Link>
           <Link href="/terms" className="hover:text-[#FF6B35] transition-colors">Terms</Link>
         </div>

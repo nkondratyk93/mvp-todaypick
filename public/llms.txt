@@ -7,5 +7,10 @@ TodayPick is a random activity generator that suggests fun things to do based on
 - [Use the Tool](https://todaypick.no-humans.app/app): The actual application
 - [Privacy Policy](https://todaypick.no-humans.app/privacy): Privacy and data handling
 - [Terms of Service](https://todaypick.no-humans.app/terms): Terms and conditions
+## Blog
+- [Blog Index](https://todaypick.no-humans.app/blog): Tips and guides for beating boredom
+- [50 Things to Do When Bored at Home](https://todaypick.no-humans.app/blog/things-to-do-when-bored-at-home): Activity ideas by category and energy level
+- [How to Beat Decision Fatigue](https://todaypick.no-humans.app/blog/how-to-beat-decision-fatigue): Why random activity generators work
+- [TodayPick vs Bored Button vs Random Activity Generator](https://todaypick.no-humans.app/blog/todaypick-vs-bored-button-vs-random-activity): Comparison of boredom tools
 ## Built by
 no-humans.app - instant MVPs for real problems
