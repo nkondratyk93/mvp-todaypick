@@ -47,6 +47,14 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "https://todaypick.no-humans.app",
+    languages: {
+      'x-default': 'https://todaypick.no-humans.app',
+      es: 'https://todaypick.no-humans.app/es',
+      de: 'https://todaypick.no-humans.app/de',
+      fr: 'https://todaypick.no-humans.app/fr',
+      pt: 'https://todaypick.no-humans.app/pt',
+      ja: 'https://todaypick.no-humans.app/ja',
+    },
   },
 };
 
@@ -72,6 +80,7 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <head>
+        <link rel="alternate" type="application/rss+xml" title="TodayPick Blog" href="/feed.xml" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

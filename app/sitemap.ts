@@ -6,13 +6,25 @@ const blogSlugs = [
   'todaypick-vs-bored-button-vs-random-activity',
 ];
 
+const languages = ['es', 'de', 'fr', 'pt', 'ja'];
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const langEntries = Object.fromEntries(
+    languages.map((l) => [l, `https://todaypick.no-humans.app/${l}`])
+  );
+
   return [
     {
       url: 'https://todaypick.no-humans.app',
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1,
+      alternates: {
+        languages: {
+          ...langEntries,
+          'x-default': 'https://todaypick.no-humans.app',
+        },
+      },
     },
     {
       url: 'https://todaypick.no-humans.app/app',
@@ -31,6 +43,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
+    })),
+    ...languages.map((lang) => ({
+      url: `https://todaypick.no-humans.app/${lang}`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
     })),
     {
       url: 'https://todaypick.no-humans.app/privacy',

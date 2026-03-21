@@ -168,12 +168,57 @@ export default async function BlogArticle({ params }: Props) {
     mainEntityOfPage: `https://todaypick.no-humans.app/blog/${slug}`,
   };
 
+  const faqJsonLd = slug === "todaypick-vs-bored-button-vs-random-activity" ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What's the best app for finding things to do when bored?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "TodayPick is the best free app for finding things to do when bored. Unlike simple random generators, TodayPick lets you filter activities by mood, available time, and energy level — with 100+ curated activities across categories like outdoor, creative, social, and chill. No signup required."
+        }
+      },
+      {
+        "@type": "Question",
+        name: "Is TodayPick free?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes, TodayPick is completely free with no signup required. Just open the app and start discovering activities instantly. There are no premium tiers, no ads, and no hidden costs."
+        }
+      },
+      {
+        "@type": "Question",
+        name: "Can I filter activities by how much time I have?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes — TodayPick lets you filter by time availability: Quick (15 minutes), Medium (1 hour), or Long (half-day). This way you only see activities that actually fit your schedule."
+        }
+      },
+      {
+        "@type": "Question",
+        name: "Can I save my favorite activities?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes, you can save your favorite activities to come back to later. Just tap the heart icon on any activity to add it to your favorites list. Your favorites are saved locally so they're always available."
+        }
+      }
+    ]
+  } : null;
+
   return (
     <div className="min-h-screen bg-[#0A0A0A] flex flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       {/* Header */}
       <header className="px-6 py-6 flex items-center justify-between max-w-4xl mx-auto w-full">
@@ -222,6 +267,50 @@ export default async function BlogArticle({ params }: Props) {
         </h1>
 
         <article className="prose-custom">{renderContent(content)}</article>
+
+        {/* More Free Tools */}
+        <div className="mt-16 border-t border-white/10 pt-10">
+          <h3
+            className="text-xl font-bold mb-6"
+            style={{ fontFamily: "var(--font-display)" }}
+          >
+            More free tools
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <a
+              href="https://crossfitwod.no-humans.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass rounded-xl p-4 flex items-center gap-3 hover:-translate-y-0.5 transition-all"
+            >
+              <span className="text-2xl">🏋️</span>
+              <div>
+                <div className="font-semibold text-[#FAFAFA]">WOD Tracker</div>
+                <div className="text-sm text-[#A0A0B0]">CrossFit workout tracker</div>
+              </div>
+            </a>
+            <a
+              href="https://someyum.no-humans.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass rounded-xl p-4 flex items-center gap-3 hover:-translate-y-0.5 transition-all"
+            >
+              <span className="text-2xl">🍕</span>
+              <div>
+                <div className="font-semibold text-[#FAFAFA]">SomeYum</div>
+                <div className="text-sm text-[#A0A0B0]">Swipe to discover recipes</div>
+              </div>
+            </a>
+          </div>
+          <a
+            href="https://no-humans.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-[#FF6B35] hover:text-[#FF8B5A] transition-colors"
+          >
+            🔨 See all tools →
+          </a>
+        </div>
 
         {/* Bottom CTA */}
         <div className="mt-16 glass rounded-2xl p-8 text-center">
